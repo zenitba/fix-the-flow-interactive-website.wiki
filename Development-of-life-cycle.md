@@ -28,4 +28,4 @@ Ik heb de usertest gedaan met mijn zus en moeder ik heb de pagina voor hun geope
 Het is gelukt ze konden inloggen zonder problemen ze waren een beetje in shock ze hebben geen account bij Vini Mini maar ze konden wel inloggen maar wat zijn niet wisten was maak niet uit wat je intypt e-mailadres of een naam zolang het minimaal 3 letters bevat kan je inloggen. 
 
 ### Feedback
-De background is niet responsive en de logo is een background image inplaats van in de code gecodeerd.
+De background is niet responsive en misschien als extra leuke animatie of transtion als je naar de andere pagina gaat.
