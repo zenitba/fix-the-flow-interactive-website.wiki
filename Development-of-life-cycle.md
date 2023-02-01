@@ -8,6 +8,9 @@ Userstory: Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies
 
 ### Ontwerpen📝
 De schetsen had ik al gemaakt van de bijbehorende deeltaak fix the flow.
+![tempImageeIcORM](https://user-images.githubusercontent.com/112856019/216160553-a42d1c0d-445e-46df-b9e1-6b92e214fab4.gif)
+![tempImagepEhsEG](https://user-images.githubusercontent.com/112856019/216160558-4fb91258-c204-4555-b004-f29f09efa68a.gif)
+
 
 ### Bouwen 🛠️
 
