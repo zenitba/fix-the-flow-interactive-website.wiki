@@ -4,8 +4,7 @@ In deze deeltaak wou ik de feedback verwerken van de opdrachtgevers.
 Hun feedback was de pagina meer gepersonaliseerd maken mijn oplossing daarvoor was een inlog scherm maken.
 
 ### User story👥
-
-Userstory: Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies behorende bij de betreffende dag kunnen lezen, zodat de kans op een allergische reactie bij mijn kind kleiner wordt. 
+`Userstory: Als ouder wil ik bij het openen van Mijn Vini Mini persoonlijk advies behorende bij de betreffende dag kunnen lezen, zodat de kans op een allergische reactie bij mijn kind kleiner wordt. `
 
 ### Ontwerpen📝
 De schetsen had ik al gemaakt van de bijbehorende deeltaak fix the flow.
@@ -71,5 +70,5 @@ Roelie en Amber hebben een usertest gedaan op mijn website en hebben hun feedbac
 >https://github.com/zenitba/fix-the-flow-interactive-website/issues
 
 **Feedback**
-*De achtergrond is niet responsive en misschien als extra leuke animatie of transtion als je naar de andere pagina gaat.
-*De overflow nog fixen
+* De achtergrond is niet responsive en misschien als extra leuke animatie of transtion als je naar de andere pagina gaat.
+* De overflow nog fixen
