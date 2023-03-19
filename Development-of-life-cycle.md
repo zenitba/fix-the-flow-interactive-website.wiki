@@ -72,3 +72,8 @@ Roelie en Amber hebben een usertest gedaan op mijn website en hebben hun feedbac
 **Feedback**
 * De achtergrond is niet responsive en misschien als extra leuke animatie of transtion als je naar de andere pagina gaat.
 * De overflow nog fixen
+
+### Testen
+Ik heb een lighthouse test uitgevoerd hier is de resultaat:
+
+<img width="551" alt="Schermafbeelding 2023-03-19 om 15 25 29" src="https://user-images.githubusercontent.com/112856019/226184379-6458a4ff-877d-43cf-b01d-b70ae44ddeed.png">
